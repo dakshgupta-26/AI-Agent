@@ -33,6 +33,20 @@ AI Output:
 - **Difficulty Progression**: Easy → Medium → Hard topic flow
 - **Time Optimization**: Allocates study time based on topic complexity
 
+
+### Screenshot
+
+<img width="1880" height="916" alt="Screenshot 2025-09-25 202820" src="https://github.com/user-attachments/assets/a576e1b0-da2c-44ad-a90f-78bf3b6527b8" />
+<img width="1864" height="910" alt="Screenshot 2025-09-25 202543" src="https://github.com/user-attachments/assets/d33a0d2c-b16c-4ded-9245-56a51774779e" />
+
+<img width="1807" height="897" alt="Screenshot 2025-09-25 202611" src="https://github.com/user-attachments/assets/dbfca541-7160-48a8-a391-507d164fd054" />
+<img width="1113" height="730" alt="Screenshot 2025-09-25 202647" src="https://github.com/user-attachments/assets/0eca1c66-2374-417a-8bf2-4f794a25b7c4" />
+
+<img width="1099" height="815" alt="Screenshot 2025-09-25 202900" src="https://github.com/user-attachments/assets/20155d1b-121c-4e46-a41b-9c2dbe273151" />
+
+<img width="1868" height="909" alt="Screenshot 2025-09-25 203033" src="https://github.com/user-attachments/assets/673514e7-cc2b-4913-a61b-91f6d53f5d66" />
+
+
 ### 📊 **2. AI Progress Analysis & Insights**
 ```
 AI Analysis Output:
